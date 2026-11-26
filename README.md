@@ -276,11 +276,8 @@ I have **8+ years of graphic design and visual communication experience**, inclu
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.shion.dev/api?username=SajjadHossainSoykot&theme=react&hide_border=true&include_all_commits=true&show_icons=true" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=SajjadHossainSoykot&theme=react&hide_border=true&layout=compact&langs_count=8&size_weight=0.05&count_weight=0.95" alt="Repository language statistics" />
+  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=SajjadHossainSoykot&theme=react&hide_border=true&layout=compact&langs_count=10&size_weight=0.05&count_weight=0.95" alt="Repository language statistics" />
 </p>
-
-<details>
-  <summary><strong>More contribution activity</strong></summary>
 
   <p align="center">
     <img src="https://streak-stats.demolab.com/?user=SajjadHossainSoykot&theme=react&hide_border=true" alt="GitHub contribution streak" />
@@ -288,8 +285,6 @@ I have **8+ years of graphic design and visual communication experience**, inclu
   <p align="center">
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SajjadHossainSoykot&theme=react" alt="GitHub contribution summary" width="100%" />
   </p>
-
-</details>
 
 ---
 
