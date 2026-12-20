@@ -48,13 +48,13 @@ Alongside software development, I bring **8+ years of graphic design and visual 
 ## Professional Experience
 
 ### Lead Developer & Digital Transformation Coordinator
-**Unnayan Sahayak Sangstha (USS)** | Contract, Hybrid | Apr 2026 - Present
+**Unnayan Sahayak Sangstha (USS)** | Contract, Hybrid | Apr 2026 - Dec 2026
 
 - Designed and developed the official NGO platform as the sole developer, integrating a CMS, secure administrative workflows, and role-based access for an organization with **13,000+ members and 50+ staff and officers**.
 - Translate organizational requirements into software features and manage integrations, deployment, DNS, SEO, troubleshooting, and ongoing technical operations.
 
 ### Web Developer & System Administrator
-**Department of ICT, Islamic University** | Part-time, On-site | Dec 2024 - Present
+**Department of ICT, Islamic University** | Part-time, On-site | Dec 2024 - Dec 2026
 
 - Contribute to institutional web systems, Node.js/Express REST endpoints, MongoDB-backed features, registration workflows, and student-facing services.
 - Implemented student and alumni directories, live class schedules, and academic information within a team-developed platform.
